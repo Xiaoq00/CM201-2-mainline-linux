@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hi3798 盒子控制台</title>
+<style>
+:root{
+  --bg:#060a17;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.095);
+  --txt:#e9eefc;--sub:#8b98b8;--cyan:#3ee6d0;--violet:#7c6cff;--amber:#ffb454;--rose:#ff6b81;--green:#4ade80;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);color:var(--txt);min-height:100vh;padding:26px 18px 44px;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 10% -10%,rgba(62,230,208,.15),transparent 62%),
+    radial-gradient(860px 540px at 94% 4%,rgba(124,108,255,.22),transparent 62%),
+    radial-gradient(720px 520px at 50% 112%,rgba(255,107,129,.10),transparent 60%);
+}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:14px}
+.brand{display:flex;align-items:center;gap:13px}
+.logo{
+  width:44px;height:44px;border-radius:13px;flex:none;
+  background:linear-gradient(135deg,var(--cyan),var(--violet));
+  box-shadow:0 0 26px rgba(62,230,208,.35);
+  display:flex;align-items:center;justify-content:center;font-weight:800;color:#04101a;font-size:19px;
+}
+.brand h1{font-size:20px;font-weight:700;letter-spacing:.6px}
+.brand .sub{font-size:12px;color:var(--sub);margin-top:3px}
+.right{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.clock{font-variant-numeric:tabular-nums;font-size:15px;color:var(--sub)}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:7px 13px;border-radius:999px;
+  background:rgba(62,230,208,.1);border:1px solid rgba(62,230,208,.3);color:var(--cyan);
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:pulse 1.6s infinite}
+.badge.off{background:rgba(255,107,129,.1);border-color:rgba(255,107,129,.35);color:var(--rose)}
+.badge.off i{background:var(--rose);box-shadow:0 0 10px var(--rose)}
+@keyframes pulse{50%{opacity:.35;transform:scale(.78)}}
+
+.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  transition:transform .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.18)}
+.card h3{font-size:12px;font-weight:500;color:var(--sub);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:14px}
+.ring{position:relative;width:138px;height:138px;margin:0 auto}
+.ring svg{width:138px;height:138px;transform:rotate(-90deg)}
+.ring .bg{fill:none;stroke:rgba(255,255,255,.075);stroke-width:9}
+.ring .fg{fill:none;stroke-width:9;stroke-linecap:round;transition:stroke-dashoffset .9s cubic-bezier(.4,0,.2,1)}
+.ring .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .val{font-size:29px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.05}
+.ring .unit{font-size:11px;color:var(--sub);margin-top:3px}
+.meta{margin-top:13px;text-align:center;font-size:12px;color:var(--sub);line-height:1.6}
+
+.chart-card{margin-bottom:16px}
+.chart-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.chart-head h3{margin:0}
+.chart-head span{font-size:12px;color:var(--sub)}
+#spark{width:100%;height:118px;display:block}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.kv{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:14px}
+.kv:last-child{border-bottom:none}
+.kv .k{color:var(--sub);font-size:13px}
+.kv .v{font-variant-numeric:tabular-nums;text-align:right}
+.kv .v.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+
+.net-item{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.07);gap:10px}
+.net-item:last-child{border-bottom:none}
+.net-name{display:flex;align-items:center;gap:9px;font-size:14px}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.dot.up{background:var(--green);box-shadow:0 0 9px rgba(74,222,128,.6)}
+.dot.down{background:#525e7a}
+.net-ip{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;text-align:right}
+.net-ip small{display:block;color:var(--sub);font-size:11px;margin-top:2px;font-family:inherit}
+
+.svc{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:14px}
+.svc:last-child{border-bottom:none}
+.pill{font-size:11px;padding:3px 10px;border-radius:999px;background:rgba(74,222,128,.12);color:var(--green);border:1px solid rgba(74,222,128,.3)}
+.pill.off{background:rgba(255,107,129,.12);color:var(--rose);border-color:rgba(255,107,129,.3)}
+
+footer{margin-top:20px;text-align:center;font-size:12px;color:var(--sub);opacity:.8}
+@media(max-width:900px){.hero{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+@media(max-width:480px){.hero{grid-template-columns:1fr 1fr;gap:12px}.ring,.ring svg{width:108px;height:108px}.ring .val{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">H</div>
+      <div>
+        <h1>Hi3798 盒子控制台</h1>
+        <div class="sub" id="sub">正在连接盒子…</div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="clock" id="clock"></div>
+      <div class="badge" id="badge"><i></i><span>在线</span></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="card">
+      <h3>CPU 温度</h3>
+      <div class="ring">
+        <svg viewBox="0 0 140 140">
+          <circle class="bg" cx="70" cy="70" r="58"></circle>
+          <circle class="fg" id="r-temp" cx="70" cy="70" r="58" stroke="#ffb454" stroke-dasharray="364.4" stroke-dashoffset="364.4"></circle>
+        </svg>
+        <div class="center"><div class="val" id="v-temp">--</div><div class="unit">°C</div></div>
+      </div>
+      <div class="meta" id="m-temp">soc-thermal</div>
+    </div>
+    <div class="card">
+      <h3>CPU 负载</h3>
+      <div class="ring">
+        <svg viewBox="0 0 140 140">
+          <circle class="bg" cx="70" cy="70" r="58"></circle>
+          <circle class="fg" id="r-cpu" cx="70" cy="70" r="58" stroke="#3ee6d0" stroke-dasharray="364.4" stroke-dashoffset="364.4"></circle>
+        </svg>
+        <div class="center"><div class="val" id="v-cpu">--</div><div class="unit">%</div></div>
+      </div>
+      <div class="meta" id="m-cpu">4 核 · — MHz</div>
+    </div>
+    <div class="card">
+      <h3>内存</h3>
+      <div class="ring">
+        <svg viewBox="0 0 140 140">
+          <circle class="bg" cx="70" cy="70" r="58"></circle>
+          <circle class="fg" id="r-mem" cx="70" cy="70" r="58" stroke="#7c6cff" stroke-dasharray="364.4" stroke-dashoffset="364.4"></circle>
+        </svg>
+        <div class="center"><div class="val" id="v-mem">--</div><div class="unit">%</div></div>
+      </div>
+      <div class="meta" id="m-mem">— / — MB</div>
+    </div>
+    <div class="card">
+      <h3>存储</h3>
+      <div class="ring">
+        <svg viewBox="0 0 140 140">
+          <circle class="bg" cx="70" cy="70" r="58"></circle>
+          <circle class="fg" id="r-disk" cx="70" cy="70" r="58" stroke="#ff6b81" stroke-dasharray="364.4" stroke-dashoffset="364.4"></circle>
+        </svg>
+        <div class="center"><div class="val" id="v-disk">--</div><div class="unit">%</div></div>
+      </div>
+      <div class="meta" id="m-disk">— / — GB</div>
+    </div>
+  </section>
+
+  <section class="card chart-card">
+    <div class="chart-head">
+      <h3>温度趋势</h3>
+      <span id="chart-info">最近 2 分钟</span>
+    </div>
+    <canvas id="spark"></canvas>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h3>系统信息</h3>
+      <div class="kv"><span class="k">主机名</span><span class="v mono" id="i-host">—</span></div>
+      <div class="kv"><span class="k">操作系统</span><span class="v" id="i-os">—</span></div>
+      <div class="kv"><span class="k">内核版本</span><span class="v mono" id="i-kernel">—</span></div>
+      <div class="kv"><span class="k">已运行</span><span class="v" id="i-uptime">—</span></div>
+      <div class="kv"><span class="k">平均负载</span><span class="v mono" id="i-load">—</span></div>
+    </div>
+    <div class="card">
+      <h3>网络</h3>
+      <div id="net-list"><div class="net-item"><span class="net-name">正在读取…</span></div></div>
+    </div>
+    <div class="card">
+      <h3>运行服务</h3>
+      <div id="svc-list"></div>
+    </div>
+    <div class="card">
+      <h3>硬件速览</h3>
+      <div class="kv"><span class="k">处理器</span><span class="v" id="h-cpu">4× Cortex-A53</span></div>
+      <div class="kv"><span class="k">内存</span><span class="v" id="h-mem">—</span></div>
+      <div class="kv"><span class="k">存储（eMMC）</span><span class="v" id="h-disk">—</span></div>
+      <div class="kv"><span class="k">温度传感器</span><span class="v" id="h-temp">—</span></div>
+      <div class="kv"><span class="k">红外接收</span><span class="v" id="h-ir">—</span></div>
+    </div>
+  </section>
+
+  <footer id="foot">数据每 2 秒自动刷新</footer>
+</div>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const C = 2 * Math.PI * 58; // 364.4
+  const tempHist = [];
+  const MAXH = 60;
+  let netInit = false, svcInit = false;
+  let offline = false;
+
+  function setRing(id, pct, color){
+    const el = $(id);
+    el.style.strokeDashoffset = C * (1 - Math.max(0, Math.min(100, pct)) / 100);
+    el.style.stroke = color;
+  }
+  function fmtUptime(s){
+    s = Math.floor(s);
+    const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+    return (d ? d + ' 天 ' : '') + (h ? h + ' 小时 ' : '') + m + ' 分钟';
+  }
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+  function tickClock(){
+    const n = new Date();
+    $('#clock').textContent = n.getFullYear() + '-' + pad(n.getMonth() + 1) + '-' + pad(n.getDate()) + '  ' + pad(n.getHours()) + ':' + pad(n.getMinutes()) + ':' + pad(n.getSeconds());
+  }
+  setInterval(tickClock, 1000); tickClock();
+
+  function drawSpark(){
+    const cv = $('#spark');
+    const dpr = window.devicePixelRatio || 1;
+    const w = cv.clientWidth, h = cv.clientHeight;
+    if (!w || !h) return;
+    cv.width = w * dpr; cv.height = h * dpr;
+    const g = cv.getContext('2d');
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.clearRect(0, 0, w, h);
+    if (tempHist.length < 2) return;
+    const data = tempHist.slice(-MAXH);
+    const min = Math.min.apply(null, data) - 2;
+    const max = Math.max.apply(null, data) + 2;
+    const padL = 34, padR = 10, padT = 8, padB = 16;
+    const iw = w - padL - padR, ih = h - padT - padB;
+    const x = i => padL + iw * i / (MAXH - 1);
+    const y = v => padT + ih * (1 - (v - min) / (max - min || 1));
+
+    // 网格线
+    g.strokeStyle = 'rgba(255,255,255,.07)';
+    g.lineWidth = 1;
+    for (let k = 0; k <= 3; k++) {
+      const yy = padT + ih * k / 3;
+      g.beginPath(); g.moveTo(padL, yy); g.lineTo(w - padR, yy); g.stroke();
+      g.fillStyle = 'rgba(139,152,184,.9)';
+      g.font = '11px system-ui,sans-serif';
+      g.textAlign = 'right'; g.textBaseline = 'middle';
+      g.fillText(Math.round(max - (max - min) * k / 3) + '°', padL - 6, yy);
+    }
+    // 折线 + 面积
+    g.beginPath();
+    data.forEach((v, i) => { i ? g.lineTo(x(i), y(v)) : g.moveTo(x(i), y(v)); });
+    g.strokeStyle = '#ffb454';
+    g.lineWidth = 2;
+    g.lineJoin = 'round';
+    g.shadowColor = 'rgba(255,180,84,.6)';
+    g.shadowBlur = 8;
+    g.stroke();
+    g.shadowBlur = 0;
+    g.lineTo(x(data.length - 1), padT + ih);
+    g.lineTo(x(0), padT + ih);
+    g.closePath();
+    const grad = g.createLinearGradient(0, padT, 0, padT + ih);
+    grad.addColorStop(0, 'rgba(255,180,84,.28)');
+    grad.addColorStop(1, 'rgba(255,180,84,0)');
+    g.fillStyle = grad;
+    g.fill();
+    // 最新点
+    const lx = x(data.length - 1), ly = y(data[data.length - 1]);
+    g.beginPath(); g.arc(lx, ly, 3.5, 0, Math.PI * 2);
+    g.fillStyle = '#ffb454'; g.fill();
+    g.beginPath(); g.arc(lx, ly, 7, 0, Math.PI * 2);
+    g.fillStyle = 'rgba(255,180,84,.25)'; g.fill();
+  }
+
+  function renderNet(net){
+    const box = $('#net-list');
+    if (!net || !net.length) { box.innerHTML = '<div class="net-item"><span class="net-name">无网络接口</span></div>'; return; }
+    box.innerHTML = net.map(n => {
+      const up = n.state === 'up';
+      const sub = [n.speed, n.ssid].filter(Boolean).join(' · ');
+      return '<div class="net-item"><span class="net-name"><i class="dot ' + (up ? 'up' : 'down') + '"></i>' + n.label + ' ' + n.name + '</span>' +
+             '<span class="net-ip">' + n.ip + (sub ? '<small>' + sub + '</small>' : '') + '</span></div>';
+    }).join('');
+  }
+
+  function renderSvc(svc){
+    $('#svc-list').innerHTML = (svc || []).map(s => {
+      const on = s.state === 'active';
+      return '<div class="svc"><span>' + s.label + '</span><span class="pill ' + (on ? '' : 'off') + '">' + (on ? '运行中' : s.state) + '</span></div>';
+    }).join('');
+  }
+
+  function render(d){
+    if (offline) { offline = false; $('#badge').className = 'badge'; $('#badge').querySelector('span').textContent = '在线'; }
+    $('#sub').textContent = d.os + ' · ' + d.kernel + ' · ' + d.hostname;
+
+    // 温度
+    if (d.temp_c != null) {
+      tempHist.push(d.temp_c);
+      if (tempHist.length > MAXH * 2) tempHist.splice(0, tempHist.length - MAXH);
+      $('#v-temp').textContent = Math.round(d.temp_c);
+      const tp = Math.max(0, Math.min(100, (d.temp_c - 20) / 75 * 100));
+      const col = d.temp_c >= 80 ? '#ff6b81' : d.temp_c >= 65 ? '#ffb454' : '#3ee6d0';
+      setRing('#r-temp', tp, col);
+      $('#m-temp').textContent = 'soc-thermal · ' + d.temp_c.toFixed(1) + ' °C';
+    }
+    // CPU
+    $('#v-cpu').textContent = d.cpu.percent.toFixed(0);
+    setRing('#r-cpu', d.cpu.percent, d.cpu.percent >= 85 ? '#ff6b81' : '#3ee6d0');
+    $('#m-cpu').textContent = d.cpu.cores + ' 核 · ' + (d.cpu.freq_mhz || '—') + ' MHz';
+    // 内存
+    $('#v-mem').textContent = d.mem.percent.toFixed(0);
+    setRing('#r-mem', d.mem.percent, '#7c6cff');
+    $('#m-mem').textContent = d.mem.used_mb + ' / ' + d.mem.total_mb + ' MB';
+    // 存储
+    $('#v-disk').textContent = d.disk.percent.toFixed(0);
+    setRing('#r-disk', d.disk.percent, d.disk.percent >= 90 ? '#ff6b81' : '#ff6b81');
+    $('#m-disk').textContent = d.disk.used_gb + ' / ' + d.disk.total_gb + ' GB';
+
+    // 系统信息
+    $('#i-host').textContent = d.hostname;
+    $('#i-os').textContent = d.os;
+    $('#i-kernel').textContent = d.kernel;
+    $('#i-uptime').textContent = fmtUptime(d.uptime);
+    $('#i-load').textContent = (d.cpu.load || []).join('  ');
+
+    // 网络 / 服务
+    renderNet(d.net);
+    renderSvc(d.services);
+    $('#h-cpu').textContent = d.cpu.cores + '× ' + d.cpu.model + ' @ ' + (d.cpu.freq_mhz || 0) + ' MHz';
+    $('#h-mem').textContent = d.mem.total_mb + ' MB';
+    $('#h-disk').textContent = d.disk.total_gb + ' GB';
+    $('#h-temp').textContent = d.temp_c != null ? d.temp_c.toFixed(1) + ' °C' : '—';
+    $('#h-ir').textContent = d.temp_c != null ? '正常' : '—';
+
+    drawSpark();
+    $('#foot').textContent = '数据每 2 秒自动刷新 · 最后更新 ' + new Date(d.ts * 1000).toTimeString().slice(0, 8);
+  }
+
+  function fail(){
+    offline = true;
+    $('#badge').className = 'badge off';
+    $('#badge').querySelector('span').textContent = '离线';
+  }
+
+  function poll(){
+    fetch('/api/stats', {cache: 'no-store'})
+      .then(r => r.json())
+      .then(render)
+      .catch(fail)
+      .finally(() => setTimeout(poll, 2000));
+  }
+  window.addEventListener('resize', drawSpark);
+  poll();
+})();
+</script>
+</body>
+</html>

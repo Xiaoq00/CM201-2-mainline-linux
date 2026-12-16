@@ -1,0 +1,3166 @@
+[spamming ctrl-c]
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[MISS] reached mainline u-boot
+[caught=True elapsed=64.0s]
+fastboot# <INTERRUPT>
+fastboot# <INTERRUPT>
+fastboot# <INTERRUPT>
+fastboot# <INTERRUPT>
+fastboot# <INTERRUPT>
+fastboot# <INTERRUPT>
+fastboot# <INTERRUPT>
+fastboot# <INTERRUPT>
+fastboot# 
+>>> setenv ipaddr 192.168.1.201
+setenv ipaddr 192.168.1.201
+fastboot# 
+>>> setenv serverip 192.168.1.146
+setenv serverip 192.168.1.146
+fastboot# 
+>>> ping 192.168.1.146
+ping 192.168.1.146
+Eth up port phy at 0x02 is connect
+Hisilicon ETH net controler
+MAC:   12-C9-AE-CD-3C-9B
+UP_PORT : phy status change : LINK=UP : DUPLEX=FULL : SPEED=100M
+Using up device
+host 192.168.1.146 is alive
+fastboot# 
+>>> tftp 0x10000000 kernel_snapshot.bin
+tftp 0x10000000 kernel_snapshot.bin
+Eth up port phy at 0x02 is connect
+Hisilicon ETH net controler
+MAC:   12-C9-AE-CD-3C-9B
+UP_PORT : phy status change : LINK=UP : DUPLEX=FULL : SPEED=100M
+Using up device
+TFTP from server 192.168.1.146; our IP address is 192.168.1.201
+Download Filename 'kernel_snapshot.bin'.
+Download to address: 0x10000000
+Downloading: *#	[ Connected ]
+################################	[ 1.000 MB]
+################################	[ 2.000 MB]
+################################	[ 3.000 MB]
+################################	[ 4.000 MB]
+################################	[ 5.000 MB]
+################################	[ 6.000 MB]
+################################	[ 7.000 MB]
+################################	[ 8.000 MB]
+################################	[ 9.000 MB]
+################################	[10.000 MB]
+################################	[11.000 MB]
+################################	[12.000 MB]
+################################	[13.000 MB]
+################################	[14.000 MB]
+################################	[15.000 MB]
+################################	[16.000 MB]
+################################	[17.000 MB]
+################################	[18.000 MB]
+################################	[19.000 MB]
+################################	[20.000 MB]
+################################	[21.000 MB]
+################################	[22.000 MB]
+################################	[23.000 MB]
+################################	[24.000 MB]
+################################	[25.000 MB]
+################################	[26.000 MB]
+################################	[27.000 MB]
+################################	[28.000 MB]
+################################	[29.000 MB]
+################################	[30.000 MB]
+################################	[31.000 MB]
+################################	[32.000 MB] [BlockCounter Reset]
+################################	[33.000 MB]
+################################	[34.000 MB]
+################################	[35.000 MB]
+################################	[36.000 MB]
+################################	[37.000 MB]
+################################	[38.000 MB]
+################################	[39.000 MB]
+################################	[40.000 MB]
+################################	[41.000 MB]
+################################	[42.000 MB]
+################################	[43.000 MB]
+################################	[44.000 MB]
+################################	[45.000 MB]
+################################	[46.000 MB]
+################################	[47.000 MB]
+################################	[48.000 MB]
+################################	[49.000 MB]
+################################	[50.000 MB]
+################################	[51.000 MB]
+################################	[52.000 MB]
+################################	[53.000 MB]
+################################	[54.000 MB]
+
+done
+Bytes transferred = 56623104 (3600000 hex)
+fastboot# 
+>>> crc32 0x10000000 0x3600000
+crc32 0x10000000 0x3600000
+CRC32 for 10000000 ... 135fffff ==> 6071b030
+fastboot# 
+>>> mmc write 0 0x10000000 0x82000 0x1B000
+mmc write 0 0x10000000 0x82000 0x1B000
+
+MMC write: dev # 0, block # 532480, count 110592 ... 110592 blocks written: OK
+
+27683036 Bytes/s
+fastboot# 
+>>> mmc read 0 0x20000000 0x82000 0x1B000
+mmc read 0 0x20000000 0x82000 0x1B000
+
+MMC read: dev # 0, block # 532480, count 110592 ... 110592 blocks read: OK
+
+116637721 Bytes/s
+fastboot# 
+>>> crc32 0x20000000 0x3600000
+crc32 0x20000000 0x3600000
+CRC32 for 20000000 ... 235fffff ==> 6071b030
+fastboot# 
+>>> tftp 0x0f000000 dtb_snapshot.bin
+tftp 0x0f000000 dtb_snapshot.bin
+Eth up port phy at 0x02 is connect
+Hisilicon ETH net controler
+MAC:   12-C9-AE-CD-3C-9B
+UP_PORT : phy status change : LINK=UP : DUPLEX=FULL : SPEED=100M
+Using up device
+TFTP from server 192.168.1.146; our IP address is 192.168.1.201
+Download Filename 'dtb_snapshot.bin'.
+Download to address: 0xf000000
+Downloading: *#	[ Connected ]
+
+done
+Bytes transferred = 16384 (4000 hex)
+fastboot# 
+>>> crc32 0x0f000000 0x4000
+crc32 0x0f000000 0x4000
+CRC32 for 0f000000 ... 0f003fff ==> 4286de76
+fastboot# 
+>>> mmc write 0 0x0f000000 0xC2000 0x20
+mmc write 0 0x0f000000 0xC2000 0x20
+
+MMC write: dev # 0, block # 794624, count 32 ... 32 blocks written: OK
+
+3898477 Bytes/s
+fastboot# 
+>>> mmc read 0 0x20000000 0xC2000 0x20
+mmc read 0 0x20000000 0xC2000 0x20
+
+MMC read: dev # 0, block # 794624, count 32 ... 32 blocks read: OK
+
+4478134 Bytes/s
+fastboot# 
+>>> crc32 0x20000000 0x4000
+crc32 0x20000000 0x4000
+CRC32 for 20000000 ... 20003fff ==> 4286de76
+fastboot# 
+>>> mmc read 0 0x10000000 0x82000 0x1B000
+mmc read 0 0x10000000 0x82000 0x1B000
+
+MMC read: dev # 0, block # 532480, count 110592 ... 110592 blocks read: OK
+
+116627471 Bytes/s
+fastboot# 
+>>> mmc read 0 0x0f000000 0xC2000 0x800
+mmc read 0 0x0f000000 0xC2000 0x800
+
+MMC read: dev # 0, block # 794624, count 2048 ... 2048 blocks read: OK
+
+81512437 Bytes/s
+fastboot# 
+>>> mmc read 0 0x02000000 0xD2000 0x800
+mmc read 0 0x02000000 0xD2000 0x800
+
+MMC read: dev # 0, block # 860160, count 2048 ... 2048 blocks read: OK
+
+81512437 Bytes/s
+fastboot# 
+>>> go 0x0203F000
+go 0x0203F000
+## Starting application at 0x0203F000 ...
+
+LOADER:  Built 2026/12/14 17:46:18+0800 Commit-id 77fa164
+LOADER:  Switched to aarch64 mode
+LOADER:  Entering ARM TRUSTED FIRMWARE
+LOADER:  CPU0 executes at 0xWarning: Running in recovery mode
+0200f000
+
+NOTICE:  Booting Trusted Firmware
+NOTICE:  BL1: v2.8(release):4bfb412-dirty
+NOTICE:  BL1: Built : 16:46:18, Dec 14 2026
+NOTICE:  BL1: Booting BL2
+NOTICE:  BL2: v2.8(release):4bfb412-dirty
+NOTICE:  BL2: Built : 16:46:18, Dec 14 2026
+NOTICE:  BL1: Booting BL31
+NOTICE:  BL31: v2.8(release):4bfb412-dirty
+NOTICE:  BL31: Built : 18:09:23, Dec 15 2026
+NOTICE:  GICv2: all-Group0 init GICD_CTLR=1 GICC_CTLR=1e1 IGROUPR0=0 ISEN0=ffff
+
+
+U-Boot 2025.07-g074e05952705-dirty (Dec 15 2026 - 13:25:01 +0800)HC2910
+
+Model: Skyworth HC2910 with board label 2AGHD05
+DRAM:  1 GiB
+Core:  11 devices, 9 uclasses, devicetree: separate
+MMC:   mmc@9830000: 0
+Loading Environment from nowhere... OK
+In:    serial@8b00000
+Out:   serial@8b00000
+Err:   serial@8b00000
+Hit any key to stop autoboot:  2  1  0 
+## Flattened Device Tree blob at 0f000000
+   Booting using the fdt blob at 0xf000000
+Working FDT set to f000000
+   Loading Device Tree to 000000003cf67000, end 000000003cf6dfff ... OK
+Working FDT set to 3cf67000
+
+Starting kernel ...
+
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd034]
+[    0.000000] Linux version 7.2.0-rc5-gebc287c356ec-dirty (root@DESKTOP-J4AGP4H) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #22 SMP PREEMPT Wed Dec 16 09:28:25 CST 2026
+[    0.000000] KASLR disabled on command line
+[    0.000000] Machine model: Hi3798MV300 TV box
+[    0.000000] earlycon: pl11 at MMIO32 0x00000000f8b00000 (options '')
+[    0.000000] printk: legacy bootconsole [pl11] enabled
+[    0.000000] efi: UEFI not found.
+[    0.000000] OF: reserved mem: 0x0000000000c00000..0x0000000000c3ffff (256 KiB) nomap non-reusable sml@c00000
+[    0.000000] OF: reserved mem: 0x0000000002000000..0x000000000203ffff (256 KiB) nomap non-reusable bl31@2000000
+[    0.000000] OF: reserved mem: 0x000000003f000000..0x000000003f0fffff (1024 KiB) nomap non-reusable ramoops@3f000000
+[    0.000000] NUMA: Faking a node at [mem 0x0000000000000000-0x000000003fffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0x3fde46c0-0x3fde6d7f]
+[    0.000000] cma: Reserved 32 MiB at 0x000000003d000000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.2
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000000000000-0x000000003fffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000000000000-0x0000000000bfffff]
+[    0.000000]   node   0: [mem 0x0000000000c00000-0x0000000000c3ffff]
+[    0.000000]   node   0: [mem 0x0000000000c40000-0x0000000001ffffff]
+[    0.000000]   node   0: [mem 0x0000000002000000-0x000000000203ffff]
+[    0.000000]   node   0: [mem 0x0000000002040000-0x000000003effffff]
+[    0.000000]   node   0: [mem 0x000000003f000000-0x000000003f0fffff]
+[    0.000000]   node   0: [mem 0x000000003f100000-0x000000003fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000000000000-0x000000003fffffff]
+[    0.000000] percpu: Embedded 26 pages/cpu s67608 r8192 d30696 u106496
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] CPU features: detected: ARM erratum 845719
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: earlycon=pl011,mmio32,0xf8b00000 console=ttyAMA0,115200n8 nokaslr maxcpus=2 blkdevparts=mmcblk0:4M(fastboot),4M(bootargs),12M(recovery),4M(deviceinfo),8M(baseparam),8M(pqparam),20M(logo),20M(logobak),35M(fastplay),35M(fastplaybak),10M(ystinfo),40M(kernel),20M(misc),40M(trustedcore),800M(boot),-(rootfs)
+[    0.000000] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.000000] software IO TLB: SWIOTLB bounce buffer size adjusted to 1MB
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: mapped [mem 0x000000003ce67000-0x000000003cf67000] (1MB)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 262144
+[    0.000000] Policy zone: DMA
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU event tracing is enabled.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=4.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GIC: Using split EOI/Deactivate mode
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] arch_timer: cp15 timer running at 24.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.000001] sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[    0.008813] Console: colour dummy device 80x25
+[    0.013405] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=96000)
+[    0.023801] pid_max: default: 32768 minimum: 301
+[    0.028709] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.036207] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.044450] VFS: Finished mounting rootfs on nullfs
+[    0.051256] rcu: Hierarchical SRCU implementation.
+[    0.056157] rcu: 	Max phase no-delay instances is 1000.
+[    0.061669] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.070822] EFI services will not be available.
+[    0.075752] smp: Bringing up secondary CPUs ...
+NOTICE:  PSCI-ON: enter cpu=1 mpidr=0x1 rvbar=0x202c120
+NOTICE:  PSCI-ON: 1 LP(readonly)=0x600
+NOTICE:  PSCI-ON: 4 RST=0x1c1ee00
+NOTICE:  PSCI-ON: 5 COREPO_SRST cleared -> 0x1c1ce00
+NOTICE:  PSCI-ONF 6 CosE1 sST rkearedf->
+N1c1cE0 
+SCIIONF  PeCI-dar   li clockisritx8000et0rn NO Isc: cPrC-NNFI gi  p2 uosn0t
+donIC
+: TX3 p sP0CINONF:E:p X gpc =i rc 0T
+R=1e3 IGROUPR0=0 ISEN0=ffff
+NOTICE:  PSCI-ONF: gic cpuif enabled, hand over to kernel
+[    0.118105] Detected VIPT I-cache on CPU1
+[    0.118252] CPU1: Booted secondary processor 0x0000000001 [0x410fd034]
+[    0.118410] smp: Brought up 1 node, 2 CPUs
+[    0.134344] SMP: Total of 2 processors activated.
+[    0.139106] CPU: All CPU(s) started at EL2
+[    0.143296] CPU features: detected: 32-bit EL0 Support
+[    0.148500] CPU features: detected: 32-bit EL1 Support
+[    0.153702] CPU features: detected: CRC32 instructions
+[    0.158910] CPU features: detected: PMUv3
+[    0.163001] alternatives: applying system-wide alternatives
+[    0.170707] Memory: 932520K/1048576K available (18240K kernel code, 5278K rwdata, 14692K rodata, 16640K init, 696K bss, 78980K reserved, 32768K cma-reserved)
+[    0.185699] devtmpfs: initialized
+[    0.193587] posixtimers hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.201151] futex hash table entries: 1024 (65536 bytes on 1 NUMA nodes, total 64 KiB, linear).
+[    0.210517] 18816 pages in range for non-PLT usage
+[    0.210537] 510336 pages in range for PLT usage
+[    0.218812] DMI: not present or invalid.
+[    0.230203] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.237120] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.245036] audit: initializing netlink subsys (disabled)
+[    0.250847] audit: type=2000 audit(0.176:1): state=initialized audit_enabled=0 res=1
+[    0.252651] thermal_sys: Registered thermal governor 'step_wise'
+[    0.258726] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.264919] cpuidle: using governor menu
+[    0.275816] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.282764] ASID allocator initialised with 65536 entries
+[    0.292963] Serial: AMBA PL011 UART driver
+[    0.298558] pstore: Using crash dump compression: deflate
+[    0.304064] printk: legacy console [ramoops-1] enabled
+[    0.309589] pstore: Registered ramoops as persistent store backend
+[    0.315847] ramoops: using 0x100000@0x3f000000, ecc: 0
+[    0.328075] hisi_pll_prepare: PLLs are not initialized by boot loader correctly!
+[    0.335614] __clk_core_init: critical clk 'bpll' failed to prepare
+[    0.341890] hi3798mv200-crg f8a22000.clock-reset-controller: error -EINVAL: failed to register clk 'bpll' (0xffff0000003d1ec0)
+[    0.353436] hisi_clk_register_pll: failed to register clock bpll (-22), skipping
+[    0.362965] f8b00000.serial: ttyAMA0 at MMIO 0xf8b00000 (irq = 14, base_baud = 0) is a PL011 rev2
+[    0.372009] printk: console [ttyAMA0] enabled
+[    0.376436] printk: legacy bootconsole [pl11] disabled
+[    0.393048] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.393084] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.393096] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.393104] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.393114] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.393122] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.393131] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.393139] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.406790] ACPI: Interpreter disabled.
+[    0.411089] iommu: Default domain type: Translated
+[    0.411120] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.413348] SCSI subsystem initialized
+[    0.413997] usbcore: registered new interface driver usbfs
+[    0.414057] usbcore: registered new interface driver hub
+[    0.414100] usbcore: registered new device driver usb
+[    0.415058] pps_core: LinuxPPS API ver. 1 registered
+[    0.415072] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.415091] PTP clock support registered
+[    0.415260] EDAC MC: Ver: 3.0.0
+[    0.415797] scmi_core: SCMI protocol bus registered
+[    0.417233] FPGA manager framework
+[    0.418940] vgaarb: loaded
+[    0.426166] clocksource: Switched to clocksource arch_sys_counter
+[    0.426477] VFS: Disk quotas dquot_6.6.0
+[    0.426505] VFS: Dquot-cache hash table entries: 512 (4096 bytes)
+[    0.426950] pnp: PnP ACPI: disabled
+[    0.439819] NET: Registered PF_INET protocol family
+[    0.440011] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.440910] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.440940] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.440956] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.441020] TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    0.441217] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.441343] UDP hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.441537] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.445758] RPC: Registered named UNIX socket transport module.
+[    0.445783] RPC: Registered udp transport module.
+[    0.445792] RPC: Registered tcp transport module.
+[    0.445799] RPC: Registered tcp-with-tls transport module.
+[    0.445807] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.447014] PCI: CLS 0 bytes, default 64
+[    0.453339] kvm [1]: nv: 570 coarse grained trap handlers
+[    0.453656] kvm [1]: nv: 710 fine grained trap handlers
+[    0.458235] kvm [1]: IPA Size Limit: 40 bits
+[    0.470283] kvm [1]: vgic interrupt IRQ9
+[    0.485351] kvm [1]: Hyp nVHE mode initialized successfully
+[    0.530671] Initialise system trusted keyrings
+[    0.617740] workingset: timestamp_bits=42 (anon: 37) max_order=18 bucket_order=0 (anon: 0)
+[    0.618462] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.622338] NFS: Registering the id_resolver key type
+[    0.622383] Key type id_resolver registered
+[    0.622392] Key type id_legacy registered
+[    0.622423] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    0.622434] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    0.622962] Key type asymmetric registered
+[    0.622984] Asymmetric key parser 'x509' registered
+[    0.623067] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 242)
+[    0.623079] io scheduler mq-deadline registered
+[    0.623089] io scheduler kyber registered
+[    0.623133] io scheduler bfq registered
+[    0.638526] pl061_gpio f8004000.gpio: PL061 GPIO chip registered
+[    0.660095] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.720918] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    0.728019] msm_serial: driver initialized
+[    0.729159] SuperH (H)SCI(F) driver initialized
+[    0.729487] STM32 USART driver initialized
+[    0.742559] loop: module loaded
+[    0.744936] megasas: 07.734.00.00-rc1
+[    0.760175] tun: Universal TUN/TAP device driver, 1.6
+[    1.291210] Generic PHY f9c31100.mdio:02: attached PHY driver (mii_bus:phy_addr=f9c31100.mdio:02, irq=POLL)
+[    1.291244] phy_id=0x20669903, phy_mode=mii
+[    1.291293] hisi-femac f9c30000.ethernet: using random MAC address <MAC>
+[    1.292643] VFIO - User Level meta-driver version: 0.3
+[    1.301736] usbcore: registered new interface driver usb-storage
+[    1.310669] i2c_dev: i2c /dev entries driver
+[    1.315137] IR NEC 
+[capture 150s]
+protocol handler initialized
+[    1.315162] IR RC5(x/sz) protocol handler initialized
+[    1.315171] IR RC6 protocol handler initialized
+[    1.315343] hix5hd2-ir f8001000.ir: no power-reg
+[    1.315511] Registered IR keymap rc-empty
+[    1.315597] rc rc0: hix5hd2-ir as /devices/virtual/rc/rc0
+[    1.315781] rc rc0: lirc_dev: driver hix5hd2-ir registered at minor = 0, raw IR receiver, no transmitter
+[    1.315906] input: hix5hd2-ir as /devices/virtual/rc/rc0/input0
+[    1.359607] hi3798-thermal f8a23000.tsensor: tsensor registered, 10.000 degC
+[    1.361542] sp805-wdt f8a2c000.watchdog: registration successful
+[    1.383276] dwmmc_hi3798mv200 f9830000.mmc: IDMAC supports 32-bit address mode.
+[    1.383320] dwmmc_hi3798mv200 f9830000.mmc: Using internal DMA controller.
+[    1.383337] dwmmc_hi3798mv200 f9830000.mmc: Version ID is 290a
+[    1.383383] dwmmc_hi3798mv200 f9830000.mmc: DW MMC controller at irq 29,32 bit host data width,256 deep fifo
+[    1.383475] mmc_host mmc0: card is non-removable.
+[    1.383671] dwmmc_hi3798mv200 f9820000.mmc: IDMAC supports 32-bit address mode.
+[    1.383697] dwmmc_hi3798mv200 f9820000.mmc: Using internal DMA controller.
+[    1.383713] dwmmc_hi3798mv200 f9820000.mmc: Version ID is 290a
+[    1.383749] dwmmc_hi3798mv200 f9820000.mmc: DW MMC controller at irq 28,32 bit host data width,256 deep fifo
+[    1.384186] dwmmc_hi3798mv200 f9c40000.mmc: fifo-depth property not found, using value of FIFOTH register as default
+[    1.384324] dwmmc_hi3798mv200 f9c40000.mmc: IDMAC supports 32-bit address mode.
+[    1.384353] dwmmc_hi3798mv200 f9c40000.mmc: Using internal DMA controller.
+[    1.384370] dwmmc_hi3798mv200 f9c40000.mmc: Version ID is 290a
+[    1.384411] dwmmc_hi3798mv200 f9c40000.mmc: DW MMC controller at irq 30,32 bit host data width,256 deep fifo
+[    1.384497] mmc_host mmc2: card is non-removable.
+[    1.386040] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 0
+[    1.386147] dwmmc_hi3798mv200 f9820000.mmc: Failed to set rate to 0
+[    1.386230] dwmmc_hi3798mv200 f9c40000.mmc: Failed to set rate to 0
+[    1.392153] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[    1.395071] usbcore: registered new interface driver usbhid
+[    1.395096] usbhid: USB HID core driver
+[    1.398265] dwmmc_hi3798mv200 f9c40000.mmc: Failed to set rate to 400000
+[    1.398301] mmc_host mmc2: Bus speed = 25000000Hz (req 400000Hz, actual 390625HZ div = 32)
+[    1.398341] dwmmc_hi3798mv200 f9820000.mmc: Failed to set rate to 400000
+[    1.398356] mmc_host mmc1: Bus speed = 150000000Hz (req 400000Hz, actual 398936HZ div = 188)
+[    1.398392] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+[    1.398406] mmc_host mmc0: Bus speed = 50000000Hz (req 400000Hz, actual 396825HZ div = 63)
+[    1.410619] dwmmc_hi3798mv200 f9820000.mmc: Failed to set rate to 0
+[    1.411732] dwmmc_hi3798mv200 f9c40000.mmc: Failed to set rate to 400000
+[    1.412577] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+[    1.414651] dwmmc_hi3798mv200 f9c40000.mm
+c: Failed to set rate to 400000
+[    1.415403] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+[    1.417031] dwmmc_hi3798mv200 f9c40000.mmc: card claims to support voltages below defined range
+[    1.419658] NET: Registered PF_INET6 protocol family
+[    1.420773] Segment Routing with IPv6
+[    1.420832] In-situ OAM (IOAM) with IPv6
+[    1.420918] NET: Registered PF_PACKET protocol family
+[    1.421000] Key type dns_resolver registered
+[    1.425798] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+[    1.434610] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+INITPROBE: dev: a[    1.434651] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+[    1.437447] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+utofs console cp[    1.438244] dwmmc_hi3798mv200 f9c40000.mmc: Failed to set rate to 0
+u_dma_latency ful[    1.440866] dwmmc_hi3798mv200 f9c40000.mmc: Failed to set rate to 0
+l gpiochip0 hwrng[    1.447617] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+[    1.453484] dwmmc_hi3798mv200 f9c40000.mmc: Failed to set rate to 400000
+ input kmsg kvm [    1.461347] registered taskstats version 1
+lirc0 loop-contr[    1.461526] Loading compiled-in X.509 certificates
+ol loop0 loop1 l[    1.463930] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+oop2 loop3 loop4 [    1.467445] dwmmc_hi3798mv200 f9830000.mmc: Failed to set rate to 400000
+[    1.467494] mmc_host mmc0: Bus speed = 50000000Hz (req 52000000Hz, actual 50000000HZ div = 0)
+loop5 loop6 loop[    1.467557] mmc_host mmc0: Bus speed = 150000000Hz (req 150000000Hz, actual 150000000HZ div = 0)
+7 mem mmcblk0 mmc[    1.467936] dwmmc_hi3798mv200 f9c40000.mmc: Failed to set rate to 400000
+blk0boot0 mmcblk0[    1.467963] mmc_host mmc2: Bus speed = 50000000Hz (req 50000000Hz, actual 50000000HZ div = 0)
+[    1.470999] mmc2: new high speed SDIO card at address 0001
+boot1 mmcblk0p1 [    1.471095] mmc_host mmc0: Bus speed = 50000000Hz (req 52000000Hz, actual 50000000HZ div = 0)
+mmcblk0p10 mmcblk[    1.471213] mmc_host mmc0: Bus speed = 150000000Hz (req 150000000Hz, actual 150000000HZ div = 0)
+[    1.471570] mmc0: new HS400 MMC card at address 0001
+0p11 mmcblk0p12 [    1.475721] Demotion targets for Node 0: null
+mmcblk0p13 mmcblk[    1.478321] mmcblk0: mmc0:0001 T22708 7.13 GiB
+0p14 mmcblk0p15 m[    1.478633] rtw88_8822bs mmc2:0001:1: Direct firmware load for rtw88/rtw8822b_fw.bin failed with error -2
+mcblk0p16 mmcblk[    1.478656] rtw88_8822bs mmc2:0001:1: failed to request firmware
+0p2 mmcblk0p3 mmc[    1.480574]  mmcblk0: p1(fastboot) p2(bootargs) p3(recovery) p4(deviceinfo) p5(baseparam) p6(pqparam) p7(logo) p8(logobak) p9(fastplay) p10(fastplaybak) p11(ystinfo) p12(kernel) p13(misc) p14(trustedcore) p15(boot) p16(rootfs)
+[    1.487754] rtw88_8822bs mmc2:0001:1: failed to load firmware
+blk0p4 mmcblk0p5[    1.487784] rtw88_8822bs mmc2:0001:1: failed to setup chip efuse info
+ mmcblk0p6 mmcblk[    1.487794] rtw88_8822bs mmc2:0001:1: failed to setup chip informat
+ion
+0p7 mmcblk0p8 mmc[    1.488044] rtw88_8822bs mmc2:0001:1: probe with driver rtw88_8822bs failed with error -22
+blk0p9 mmcblk0rp[    1.489039] mmcblk0boot0: mmc0:0001 T22708 4.00 MiB
+mb net null port [    1.494377] mmcblk0boot1: mmc0:0001 T22708 4.00 MiB
+ptmx ptyp0 ptyp1[    1.497676] mmcblk0rpmb: mmc0:0001 T22708 4.00 MiB, chardev (509:0)
+ ptyp2 ptyp3 ptyp[    1.544189] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+4 ptyp5 ptyp6 pty[    1.552993] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    1.553780] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+p7 ptyp8 ptyp9 p[    1.553967] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+typa ptypb ptypc [    1.553985] cfg80211: failed to load regulatory.db
+[    1.554288] clk: Disabling unused clocks
+ptypd ptype ptyp[    1.554373] PM: genpd: Disabling unused power domains
+f random rfkill s[    1.610905] Freeing unused kernel memory: 16640K
+napshot tty tty0 [    1.611088] Run /init as init process
+tty1 tty10 tty11[    1.629021] INITPROBE: devtmpfs mounted rc=0
+ tty12 tty13 tty1[    1.635200] INITPROBE: consoles: ttyAMA0              -W- (EC N  a)  204:64|ramoops-1            -W- (E   p a)|
+4 tty15 tty16 tt[    1.686511] INITPROBE: try open /dev/ttyAMA0
+y17 tty18 tty19 t[    1.709338] INITPROBE: ttyAMA0 redirect ok, tty=/dev/ttyAMA0
+ty2 tty20 tty21 t[    1.933245] dwmmc_hi3798mv200 f9c40000.mmc: Unexpected CMD11 timeout
+ty22 tty23 tty24 tty25 tty26 tty27 tty28 tty29 tty3 tty30 tty31 tty32 tty33 tty34 tty35 tty36 tty37 tty38 tty39 tty4 tty40 tty41 tty42 tty43 tty44 tty45 tty46 tty47 tty48 tty49 tty5 tty50 tty51 tty52 tty53 tty54 tty55 tty56 tty57 tty58 tty59 tty6 tty60 tty61 tty62 tty63 tty7 tty8 tty9 ttyAMA0 ttyS0 ttyS1 ttyS2 ttyS3 ttyp0 ttyp1 ttyp2 ttyp3 ttyp4 ttyp5 ttyp6 ttyp7 ttyp8 ttyp9 ttypa ttypb ttypc ttypd ttype ttypf urandom vcs vcs1 vcsa vcsa1 vcsu vcsu1 vfio vga_arbiter watchdog watchdog0 zero 
+
+############################################################
+#   Hi3798MV300  mainline Linux  -  initramfs              #
+############################################################
+Linux (none) 7.2.0-rc5-gebc287c356ec-dirty #22 SMP PREEMPT Wed Dec 16 09:28:25 CST 2026 aarch64 Linux
+
+如果你看到这段话,说明串口控制台已经彻底通了。
+
+--- interrupts ---
+            CPU0       CPU1       
+   9:          0          0  GICv2      25 Level     vgic
+  11:        381        232  GICv2      30 Level     arch_timer
+  12:          0          0  GICv2      27 Level     kvm guest vtimer
+  14:         18          0  GICv2      81 Level     uart-pl011
+  23:          0          0  GICv2     104 Level     f9c30000.ethernet
+  26:          0          0  GICv2      79 Level     f8001000.ir
+  28:          0          0  GICv2      66 Level     dw-mci
+  29:         85          0  GICv2      67 Level     dw-mci
+  30:        232          0  GICv2     118 Level     dw-mci
+IPI0:         35         35  Rescheduling interrupt
+s
+IPI1:         56         40  Function call interrupts
+IPI2:          0          0  CPU stop interrupts
+IPI3:          0          0  CPU stop NMIs
+IPI4:          0          0  Timer broadcast interrupts
+IPI5:         69          3  IRQ work interrupts
+IPI6:          0          0  CPU backtrace interrupts
+IPI7:          0          0  KGDB roundup interrupts
+ Err:          0
+--- uptime ---
+1.86 1.38
+--- after sleep 2 ---
+3.86 5.40
+--- stat ---
+cpu  0 0 161 540 0 6 0 0 0 0
+cpu0 0 0 84 273 0 5 0 0 0 0
+cpu1 0 0 77 266 0 0 0 0 0 0
+[    4.065094] EXT4-fs (mmcblk0p16): INFO: recovery required on readonly filesystem
+[    4.065168] EXT4-fs (mmcblk0p16): write access will be enabled during recovery
+[    4.072017] EXT4-fs (mmcblk0p16): recovery complete
+[    4.073518] EXT4-fs (mmcblk0p16): mounted filesystem f2c2eaae-b7a9-4ae5-8ca9-09b9255132a2 ro with ordered data mode. Quota mode: none.
+ROOTFS_SEARCH: fo[    4.096120] INITPROBE: ROOTFS_SEARCH: found system on /dev/mmcblk0p16, switching
+und system on /d[    4.106016] EXT4-fs (mmcblk0p16): unmounting filesystem f2c2eaae-b7a9-4ae5-8ca9-09b9255132a2.
+ev/mmcblk0p16, switching
+[    4.124931] EXT4-fs (mmcblk0p16): mounted filesystem f2c2eaae-b7a9-4ae5-8ca9-09b9255132a2 r/w with ordered data mode. Quota mode: none.
+
+[    4.440825] systemd[1]: System time advanced to timestamp on /var/lib/systemd/timesync/clock: Wed 2026-12-16 16:00:01 CST
+[!p]104[?7h[    4.530456] systemd[1]: systemd 257.13-1~deb13u1 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF -XKBCOMMON -UTMP +SYSVINIT +LIBARCHIVE)
+[    4.530580] systemd[1]: Detected architecture arm64.
+[    4.550194] dwmmc_hi3798mv200 f9830000.mmc: Unexpected interrupt latency
+
+[0;1;39mWelcome to [0m[1mDebian GNU/Linux 13 (trixie)[0m[0;1;39m![0m
+
+[    4.595354] systemd[1]: Hostname set to <hi3798>.
+[    4.962806] systemd[1]: bpf-restrict-fs: BPF LSM hook not enabled in the kernel, BPF LSM not supported.
+[    5.583385] systemd[1]: Queued start job for default target graphical.target.
+[    5.615600] systemd[1]: Created slice system-getty.slice - Slice /system/getty.
+[[0;32m  OK  [0m] Created slice [0;1;39msystem-getty.slice[0m - Slice /system/getty.
+[    5.636277] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[[0;32m  OK  [0m] Created slice [0;1;39msystem-modprobe.slice[0m - Slice /system/modprobe.
+[    5.660207] systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.
+[[0;32m  OK  [0m] Created slice [0;1;39msystem-serial\x2dget…slice[0m - Slice /system/serial-getty.
+[    5.684257] systemd[1]: Created slice system-wpa_supplicant.slice - Slice /system/wpa_supplicant.
+[[0;32m  OK  [0m] Created slice [0;1;39msystem-wpa_supplican…ice[0m - Slice /system/wpa_supplicant.
+[    5.707705] systemd[1]: Created slice user.slice - User and Session Slice.
+[[0;32m  OK  [0m] Created slice [0;1;39muser.slice[0m - User and Session Slice.
+[    5.726798] systemd[1]: Started systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+[[0;32m  OK  [0m] Started [0;1;39msystemd-ask-password-conso…[0mequests to Console Directory Watch.
+[    5.754721] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[[0;32m  OK  [0m] Started [0;1;39msystemd-ask-password-wall.…[0md Requests to Wall Directory Watch.
+[    5.778661] systemd[1]: proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point skipped, unmet condition check ConditionPathExists=/proc/sys/fs/binfmt_misc
+[    5.778875] systemd[1]: Expecting device dev-ttyAMA0.device - /dev/ttyAMA0...
+         Expecting device [0;1;39mdev-ttyAMA0.device[0m - /dev/ttyAMA0...
+[    5.814400] systemd[1]: Expecting device sys-subsystem-net-devices-wlan0.device - /sys/subsystem/net/devices/wlan0...
+         Expecting device [0;1;39msys-subsystem-net…[0m/sys/subsystem/net/devices/wlan0...
+[    5.838663] systemd[1]: Reached target paths.target - Path Units.
+[[0;32m  OK  [0m] Reached target [0;1;39mpaths.target[
+0m - Path Units.
+[    5.858542] systemd[1]: Reached target remote-fs.target - Remote File Systems.
+[[0;32m  OK  [0m] Reached target [0;1;39mremote-fs.target[0m - Remote File Systems.
+[    5.878501] systemd[1]: Reached target slices.target - Slice Units.
+[[0;32m  OK  [0m] Reached target [0;1;39mslices.target[0m - Slice Units.
+[    5.898580] systemd[1]: Reached target swap.target - Swaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mswap.target[0m - Swaps.
+[    5.931091] systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-creds.socket[0m - Credential Encryption/Decryption.
+[    5.955401] systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-initctl.socke…[0m- initctl Compatibility Named Pipe.
+[    5.979605] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-journald-dev-…socket[0m - Journal Socket (/dev/log).
+[    6.003694] systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-journald.socket[0m - Journal Sockets.
+[    6.028154] systemd[1]: Listening on systemd-networkd.socket - Network Service Netlink Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-networkd.socket[0m - Network Service Netlink Socket.
+[    6.050690] systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-uki
+[    6.050978] systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[    6.052123] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-udevd-control.socket[0m - udev Control Socket.
+[    6.099249] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-udevd-kernel.socket[0m - udev Kernel Socket.
+[    6.130848] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+         Mounting [0;1;39mdev-hugepages.mount[0m - Huge Pages File System...
+[    6.154269] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+         Mounting [0;1;39mdev-mqueue.mount[0m - POSIX Message Queue File System...
+[    6.196552] systemd[1]: Mounting run-lock.mount - Legacy Locks Directory /run/lock...
+         Mounting [0;1;39mrun-lock.mount[0m - Legacy Locks Directory /run/lock...
+[    6.231954] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+         Mounting [0;1;39msys-kernel-debug.mount[0m - Kernel Debug File System...
+[    6.265499] systemd[1]: sys-kernel-tracing.mount - Kernel Trace File System skipped, unmet condition check ConditionPathExists=/sys/kernel/tracing
+[    6.295035] systemd[1]: Mount
+ing tmp.mount - Temporary Directory /tmp...
+         Mounting [0;1;39mtmp.mount[0m - Temporary Directory /tmp...
+[    6.322712] systemd[1]: kmod-static-nodes.service - Create List of Static Device Nodes skipped, unmet condition check ConditionFileNotEmpty=/lib/modules/7.2.0-rc5-gebc287c356ec-dirty/modules.devname
+[    6.351274] systemd[1]: Starting modprobe@configfs.service - Load Kernel Module configfs...
+         Starting [0;1;39mmodprobe@configfs.service[0m - Load Kernel Module configfs...
+[    6.383155] systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+         Starting [0;1;39mmodprobe@drm.service[0m - Load Kernel Module drm...
+[    6.422829] systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+         Starting [0;1;39mmodprobe@efi_pstore.servi…[0m - Load Kernel Module efi_pstore...
+         Starting[    6.455936] systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+ [0;1;39mmodprobe@fuse.service[0m - Load Kernel Module fuse...
+[    6.478600] systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[    6.535515] systemd[1]: Starting systemd-journald.service - Journal Service...
+         Starting [0;1;39msystemd-journald.service[0m - Journal Service...
+[    6.560080] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+         Starting [0;1;39msystemd-modules-load.service[0m - Load Kernel Modules...
+[    6.599110] systemd[1]: Starting systemd-network-generator.service - Generate Network Units from Kernel Command Line...
+         Starting [0;1;39msystemd-network-generator…[0mk Units from Kernel Command Line...
+[    6.638560] systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+[    6.647184] systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+         Starting [0;1;39msystemd-remount-fs.servic…[0munt Root and Kernel File Systems...
+[    6.691182] systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+         Starting [0;1;39msystemd-tmpfiles-setup-de…[0m Device Nodes in /dev gracefully...
+[    6.734504] systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+         Starting[    6.775424] systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+ [0;1;39msystemd-udev-load-credent…[0mLoad udev Rules from Credentials...
+[    6.819087] systemd-journald[142]: Collecting audit messages is disabled.
+[    6.823174] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+         Starting [0;1;39msystemd-udev-trigger.service[0m - Coldplug All udev Devices...
+
+[    6.902027] systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[[0;32m  OK  [0m] Mounted [0;1;39mdev-hugepages.mount[0m - Huge Pages File System.
+[    6.932976] systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[[0;32m  OK  [0m] Mounted [0;1;39mdev-mqueue.mount[0m - POSIX Message Queue File System.
+[    6.979490] systemd[1]: Started systemd-journald.service - Journal Service.
+[[0;32m  OK  [0m] Started [0;1;39msystemd-journald.service[0m - Journal Service.
+[[0;32m  OK  [0m] Mounted [0;1;39mrun-lock.mount[0m - Legacy Locks Directory /run/lock.
+[[0;32m  OK  [0m] Mounted [0;1;39msys-kernel-debug.mount[0m - Kernel Debug File System.
+[[0;32m  OK  [0m] Mounted [0;1;39mtmp.mount[0m - Temporary Directory /tmp.
+[[0;32m  OK  [0m] Finished [0;1;39mmodprobe@configfs.service[0m - Load Kernel Module configfs.
+[[0;32m  OK  [0m] Finished [0;1;39mmodprobe@drm.service[0m - Load Kernel Module drm.
+[[0;32m  OK  [0m] Finished [0;1;39mmodprobe@efi_pstore.service[0m - Load Kernel Module efi_pstore.
+[[0;32m  OK  [0m] Finished [0;1;39mmodprobe@fuse.service[0m - Load Kernel Module fuse.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-modules-load.service[0m - Load Kernel Modules.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-network-generator…[0mork Units from Kernel Command Line.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-remount-fs.servic…[0mmount Root and Kernel File Systems.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-tmpfiles-setup-de…[0mic Device Nodes in /dev gracefully.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-udev-load-credent…[0m- Load udev Rules from Credentials.
+         Mounting [0;1;39msys-kernel-config.mount[0m - Kernel Configuration File System...
+         Starting [0;1;39msystemd-journal-flush.ser…[0msh Journal to Persistent Storage...
+         Starting [0;1;39msystemd-random-seed.service[0m - Load/Save OS Random Seed...
+         Starting [0;1;39msystemd-sysctl.service[0m - Apply Kernel Variables...
+         Starting [0;1;39msystemd-timesyncd.service[0m - Network Time Synchronization...
+[    7.462757] systemd-journald[142]: Received client request to flush runtime journal.
+         Starting [0;1;39msystemd-tmpfiles-setup-de…[0meate Static Device Nodes in /dev...
+[[0;32m  OK  [0m] Mounted [0;1;39msys-kernel-config.mount[0m - Kernel Configuration File System.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-sysctl.service[0m - Apply Kernel Variables.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-tmpfiles-setup-de…[0mCreate Static Device Nodes in /dev.
+[[0;32m  OK  [0m] Reached target [0;1;39mlocal-fs-pre.target[0m…Preparation for Local File Systems.
+[[0;32m  OK  [0m] Reached target [0;1;39mlocal-fs.target[0m - Local File Systems.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-sysext.socket[0m… System Extension Image Management.
+         Starting [0;1;39msystemd-udevd.service[0m - R…ager for Device Events and Files...
+
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-journal-flush.ser…[0mlush Journal to Persistent Storage.
+         Starting [0;1;39msystemd-tmpfiles-setup.se…[0mate System Files and Directories...
+[[0;32m  OK  [0m] Started [0;1;39msystemd-timesyncd.service[0m - Network Time Synchronization.
+[[0;32m  OK  [0m] Reached target [0;1;39mtime-set.target[0m - System Time Set.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-tmpfiles-setup.se…[0mreate System Files and Directories.
+[[0;32m  OK  [0m] Started [0;1;39msystemd-udevd.service[0m - Ru…anager for Device Events and Files.
+[    8.650230] random: crng init done
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-random-seed.service[0m - Load/Save OS Random Seed.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-udev-trigger.service[0m - Coldplug All udev Devices.
+[[0;32m  OK  [0m] Reached target [0;1;39msysinit.target[0m - System Initialization.
+[[0;32m  OK  [0m] Started [0;1;39mapt-daily.timer[0m - Daily apt download activities.
+[[0;32m  OK  [0m] Started [0;1;39mapt-daily-upgrade.timer[0m - …y apt upgrade and clean activities.
+[[0;32m  OK  [0m] Started [0;1;39mdpkg-db-backup.timer[0m - Daily dpkg database backup timer.
+[[0;32m  OK  [0m] Started [0;1;39me2scrub_all.timer[0m - Period…Metadata Check for All Filesystems.
+[[0;32m  OK  [0m] Started [0;1;39mfstrim.timer[0m - Discard unused filesystem blocks once a week.
+[[0;32m  OK  [0m] Started [0;1;39msystemd-tmpfiles-clean.tim…[0my Cleanup of Temporary Directories.
+[[0;32m  OK  [0m] Reached target [0;1;39mtimers.target[0m - Timer Units.
+[[0;32m  OK  [0m] Listening on [0;1;39mdbus.socket[0m - D-Bus System Message Bus Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39msshd-unix-local.socke…[0mtemd-ssh-generator, AF_UNIX Local).
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-hostnamed.socket[0m - Hostname Service Socket.
+[[0;32m  OK  [0m] Reached target [0;1;39msockets.target[0m - Socket Units.
+[[0;32m  OK  [0m] Reached target [0;1;39mbasic.target[0m - Basic System.
+         Starting [0;1;39mcpu-4core.service[0m - Enable all 4 CPU cores at boot...
+         Starting [0;1;39mdbus.service[0m - D-Bus System Message Bus...
+         Starting [0;1;39me2scrub_reap.service[0m - Re…ne ext4 Metadata Check Snapshots...
+NOTICE:  PSCI-ON: enter cpu=2 mpidr=0x2 rvbar=0x202c120
+NOTICE:  PSCI-ON: 1 LP(readonly)=0x600
+NOTICE:  PSCI-ON: 4 RST=0x1c1cc00
+NOTICE:  PSCI-ON: 5 COREPO_SRST cleared -> 0x1c18c00
+NOTICE:  PSCI-ON:0: COs=_SRpTackeare37-8
+N1c1C800
+SOI-OE:: sSCo-Oar   lovc,omp dr=tch0 r00u2
+tOTpCEi cPrCI
+NNT:Cg:c p2puoi=it
+doTeC
+N TI3Ep  =1CINOTF:EcpuX giosf1xec C
+R=1e3 IGROUPR0=0 ISEN0=ffff
+NOTICE:  PSCI-ONF: gic cpuif enabled, hand over to kernel
+[    9.552341] Detected VIPT I-cache on CPU2
+[    9.552523] CPU2: Booted secondary processor 0x0000000002 [0x410fd034]
+NOTICE:  PSCI-ON: enter cpu=3 mpidr=0x3 rvbar=0x202c120
+NOTICE:  PSCI-ON: 1 LP(readonly)=0x600
+NOTICE:  PSCI-ON: 4 RST=0x1c18800
+NOTICE:  PSCI-ON: 5 COREPO_S
+RST cleared -> 0x1c10800
+NOTICE:  PSCI-ON: : pOsE_SsSmarl=2r33f->
+N1c1C0: PSOTICN:: sSco-ONr 7 nivc, cp dw=txh000e00r
+NO IsEi  PreI
+OOTICE:  Xc uos=i doTe
+: TXCEp sP1C
+NOTFCEc  X  po =1xec CLR=1e3 IGROUPR0=0 ISEN0=ffff
+NOTICE:  PSCI-ONF: gic cpuif enabled, hand over to kernel
+[    9.629667] Detected VIPT I-cache on CPU3
+[    9.629857] CPU3: Booted secondary processor 0x0000000003 [0x410fd034]
+         Starting [0;1;39msystemd-logind.service[0m - User Login Management...
+         Starting [0;1;39mwifi-rebind.service[0m - Reb…tfs mounted so firmware can load...
+[[0;32m  OK  [0m] Started [0;1;39mdbus.service[0m - D-Bus System Message Bus.
+[[0;32m  OK  [0m] Finished [0;1;39mcpu-4core.service[0m - Enable all 4 CPU cores at boot.
+[[0;32m  OK  [0m] Finished [0;1;39me2scrub_reap.service[0m - Re…line ext4 Metadata Check Snapshots.
+[[0;32m  OK  [0m] Started [0;1;39msystemd-logind.service[0m - User Login Management.
+[   10.071823] hisi-femac f9c30000.ethernet end0: renamed from eth0
+[[0;32m  OK  [0m] Found device [0;1;39mdev-ttyAMA0.device[0m - /dev/ttyAMA0.
+[[0;32m  OK  [0m] Listening on [0;1;39msystemd-rfkill.socket[0m…ll Switch Status /dev/rfkill Watch.
+
+[   11.647920] amba f8b24000.gpio: deferred probe pending: (reason unknown)
+[   11.648105] amba f8b26000.gpio: deferred probe pending: (reason unknown)
+[   11.648131] amba f8b27000.gpio: deferred probe pending: (reason unknown)
+[   11.648152] amba f8b28000.gpio: deferred probe pending: (reason unknown)
+[   11.648172] amba f8b21000.gpio: deferred probe pending: (reason unknown)
+[   11.648192] amba f8b29000.gpio: deferred probe pending: (reason unknown)
+[   11.648211] amba f8b20000.gpio: deferred probe pending: (reason unknown)
+[   11.648231] amba f8b22000.gpio: deferred probe pending: (reason unknown)
+[   11.648251] platform f9880000.usb: deferred probe pending: (reason unknown)
+[   11.648270] amba f8b23000.gpio: deferred probe pending: (reason unknown)
+[[0m[0;31m*     [0m] (1 of 2) Job wifi-rebind.service/start running (7s / no limit)
+
+[   13.783914] rtw88_8822bs mmc2:0001:1: Firmware version 30.20.0, H2C version 14
+M[K[[0;1;31m*[0m[0;31m*    [0m] (1 of 2) Job wifi-rebind.service/start running (8s / no limit)
+M[K[[0;32m  OK  [0m] Finished [0;1;39mwifi-rebind.service[0m - Reb…ootfs mounted so firmware can load.
+[K[[0;32m  OK  [0m] Reached target [0;1;39mnetwork-pre.target[0m - Preparation for Network.
+         Starting [0;1;39msystemd-networkd.service[0m - Network Configuration...
+         Starting [0;1;39msystemd-rfkill.service[0m - Load/Save RF Kill Switch Status...
+[[0;32m  OK  [0m] Found device [0;1;39msys-subsystem-net-dev…[0m- /sys/subsystem/net/devices/wlan0.
+         Starting [0;1;39mwpa_supplicant@wlan0.serv…[0mmon (interface-specific version)...
+[[0;32m  OK  [0m] Started [0;1;39msystemd-rfkill.service[0m - Load/Save RF Kill Switch Status.
+[[0;32m  OK  [0m] Started [0;1;39mwpa_supplicant@wlan0.servi…[0maemon (interface-specific version).
+[[0;32m  OK  [0m] Started [0;1;39msystemd-networkd.service[0m - Network Configuration.
+[   14.798407] hisi-femac f9c30000.ethernet end0: Link is Up - 100Mbps/Full - flow control off
+[[0;32m  OK  [0m] Reached target [0;1;39mnetwork.target[0m - Network.
+         Starting [0;1;39mssh.service[0m - OpenBSD Secure Shell server...
+         Starting [0;1;39msystemd-networkd-persiste…[0mtent Storage in systemd-networkd...
+         Starting [0;1;39msystemd-networkd-wait-onl…[0mait for Network to be Configured...
+         Starting [0;1;39msystemd-user-sessions.service[0m - Permit User Sessions...
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-networkd-persiste…[0mistent Storage in systemd-networkd.
+[[0;32m  OK  [0m] Finished [0;1;39msystemd-user-sessions.service[0m - Permit User Sessions.
+[[0;32m  OK  [0m] Started [0;1;39mconsole-getty.service[0m - Console Getty.
+[[0;32m  OK  [0m] Started [0;1;39mgetty@tty1.service[0m - Getty on tty1.
+[[0;32m  OK  [0m] Started [0;1;39mserial-getty@ttyAMA0.service[0m - Serial Getty on ttyAMA0.
+[[0;32m  OK  [0m] Reached target [0;1;39mgetty.target[0m - Login Prompts.
+[[0;32m  OK  [0m] Started [0;1;39mssh.service[0m - OpenBSD Secure Shell server.
+
+[!p]104[?7h[6n[32766;32766H[6n
+[   20.351844] wlan0: authenticate with <MAC> (local address=<MAC>)
+[!p]104[?7h[6n[32766;32766H[6n[   20.422471] wlan0: send auth to <MAC> (try 1/3)
+[   20.459508] wlan0: authenticated
+[   20.462263] wlan0: associate with <MAC> (try 1/3)
+[   20.493427] wlan0: RX AssocResp from <MAC> (capab=0x31 status=0 aid=1)
+[   20.505796] wlan0: associated
+
+Debian GNU/Linux 13 hi3798 console
+
+hi3798 login: root (automatic login)
+
+Linux hi3798 7.2.0-rc5-gebc287c356ec-dirty #22 SMP PREEMPT Wed Dec 16 09:28:25 CST 2026 aarch64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+[?2004hroot@hi3798:~# 

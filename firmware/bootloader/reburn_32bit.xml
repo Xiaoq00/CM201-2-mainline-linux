@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="GB2312" ?>
+<Partition_Info ProgrammerFile="">
+
+<Part Sel="1" PartitionName="kernel" FlashType="emmc" FileSystem="none" Start="14M" Length="40M" SelectFile="hi_kernel-32p.bin"/>
+<Part Sel="1" PartitionName="rootfs" FlashType="emmc" FileSystem="ext3/4" Start="630M" Length="-" SelectFile="rootfs-32.img"/>
+</Partition_Info>

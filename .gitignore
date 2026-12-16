@@ -1,0 +1,38 @@
+# 大体积固件与镜像（本机/移动硬盘留档，不进版本库）
+*.img
+*.img.gz
+*.img.xz
+*.bin.gz
+kernel_snapshot.bin
+kernel_old_from_image.bin
+Image_驱动版_*.bin
+emmc_full_raw*.img
+
+# 私钥与凭据
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+known_hosts*
+*.kdbx
+
+# 原始串口/工具日志
+logs/raw/
+logs/*.log
+
+# 编译产物与临时文件
+*.o
+*.ko
+*.tmp
+*.bak
+*.orig
+build/
+out/
+__pycache__/
+*.pyc
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store

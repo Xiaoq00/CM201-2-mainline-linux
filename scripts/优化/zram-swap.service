@@ -1,0 +1,13 @@
+[Unit]
+Description=zram compressed swap (1G lzo-rle prio 100)
+After=local-fs.target
+Before=swap.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/zram-swap-setup.sh
+ExecStop=/usr/local/sbin/zram-swap-teardown.sh
+
+[Install]
+WantedBy=multi-user.target
